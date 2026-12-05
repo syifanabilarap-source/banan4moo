@@ -38,7 +38,7 @@ export default function Home() {
           </p>
         </section>
 
-        {/* Produk */}
+        {/* Produk (3 Kolom untuk Original, Tiramisu, Matcha) */}
         <section className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {products.map((p) => (
             <ProductCard key={p.id} variant={p.variant} />
