@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import { useStore } from '../lib/store';
-import { rupiah } from '../lib/format';
-import { submitOrder } from '../lib/api';
+import { useStore } from './store';
+import { rupiah } from './format';
+import { submitOrder } from './api';
 import QrisCard from './QrisCard';
 
 // Kompres gambar bukti bayar agar ukuran ringan & tersimpan aman di Google Sheets
