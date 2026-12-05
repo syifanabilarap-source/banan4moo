@@ -2,12 +2,12 @@ import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ArrowLeft, BarChart3, LogOut, Pencil } from 'lucide-react';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from 'recharts';
-import { useOrders, mergeRemoteOrders, logoutSession } from '../lib/store';
-import { fetchOrders } from '../lib/api';
-import { formatIDR } from '../lib/format';
-import { buildReport } from '../lib/report';
-import { useHpp, HPP_KEYS } from '../lib/hpp';
-import type { Product } from '../lib/types';
+import { useOrders, mergeRemoteOrders, logoutSession } from './store';
+import { fetchOrders } from './api';
+import { formatIDR } from './format';
+import { buildReport } from './report';
+import { useHpp, HPP_KEYS } from './hpp';
+import type { Product } from './types';
 
 export default function AdminReport() {
   const { orders } = useOrders();
