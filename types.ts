@@ -1,5 +1,8 @@
 export type Variant = 'Original' | 'Tiramisu' | 'Matcha';
 export type Size = 'Kecil' | 'Besar';
+export type ProductVariant = Variant;
+export type CupSize = Size;
+
 export type PaymentStatus = 'Menunggu' | 'Dibayar' | 'Dibatalkan';
 export type OrderStatus = 'Diproses' | 'Dikemas' | 'Siap Diambil' | 'Dikirim' | 'Selesai' | 'Dibatalkan';
 
