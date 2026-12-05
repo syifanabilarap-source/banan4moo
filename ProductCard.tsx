@@ -16,7 +16,7 @@ const VARIANT_INFO: Record<ProductVariant, { desc: string; img?: string }> = {
   Matcha: {
     desc: 'Perpaduan creamy banana pudding dengan aroma matcha greentea autentik yang harum dan lembut.',
     // Jika nanti punya URL foto Matcha, tempel di bawah ini:
-    // img: 'matcha.png',
+    // img: 'matcha.png.png',
   },
 };
 
