@@ -1,6 +1,6 @@
 import { Link, useNavigate } from 'react-router-dom';
 import { ArrowLeft, ClipboardList, LogOut, BarChart3 } from 'lucide-react';
-import { logoutSession } from '../lib/store';
+import { logoutSession } from './store';
 
 export default function AdminMenu() {
   const navigate = useNavigate();
