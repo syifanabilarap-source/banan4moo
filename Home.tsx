@@ -1,7 +1,7 @@
-import { useStore } from '../lib/store';
-import ProductCard from '../components/ProductCard';
-import Cart from '../components/Cart';
-import CheckoutForm from '../components/CheckoutForm';
+import { useStore } from './store';
+import ProductCard from './ProductCard';
+import Cart from './Cart';
+import CheckoutForm from './CheckoutForm';
 import { Link } from 'react-router-dom';
 import { ShieldCheck } from 'lucide-react';
 
