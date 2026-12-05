@@ -1,13 +1,21 @@
 import { useState } from 'react';
 import { loadHpp, saveHpp } from './store';
 
-export type HppKey = 'Original|Kecil' | 'Original|Besar' | 'Tiramisu|Kecil' | 'Tiramisu|Besar';
+export type HppKey =
+  | 'Original|Kecil'
+  | 'Original|Besar'
+  | 'Tiramisu|Kecil'
+  | 'Tiramisu|Besar'
+  | 'Matcha|Kecil'
+  | 'Matcha|Besar';
 
 export const HPP_KEYS: HppKey[] = [
   'Original|Kecil',
   'Original|Besar',
   'Tiramisu|Kecil',
   'Tiramisu|Besar',
+  'Matcha|Kecil',
+  'Matcha|Besar',
 ];
 
 export type HppMap = Record<string, number>;
