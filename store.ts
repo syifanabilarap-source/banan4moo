@@ -22,6 +22,7 @@ function write(key: string, value: unknown) {
 export const PRODUCTS: { id: string; variant: Variant }[] = [
   { id: 'original', variant: 'Original' },
   { id: 'tiramisu', variant: 'Tiramisu' },
+  { id: 'matcha', variant: 'Matcha' },
 ];
 
 export function newOrderId(): string {
