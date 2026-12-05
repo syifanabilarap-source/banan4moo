@@ -1,5 +1,5 @@
-import { useStore } from '../lib/store';
-import { rupiah } from '../lib/format';
+import { useStore } from './store';
+import { rupiah } from './format';
 
 export default function Cart() {
   const { cart, removeItem, updateQty, clearCart } = useStore();
