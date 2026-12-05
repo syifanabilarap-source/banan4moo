@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { useStore } from '../lib/store';
-import { getPrice, SIZES } from '../lib/types';
-import type { ProductVariant, CupSize } from '../lib/types';
-import { rupiah } from '../lib/format';
+import { useStore } from './store';
+import { getPrice, SIZES } from './types';
+import type { ProductVariant, CupSize } from './types';
+import { rupiah } from './format';
 
 const VARIANT_INFO: Record<ProductVariant, { desc: string; img?: string }> = {
   Original: {
