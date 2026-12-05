@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Lock } from 'lucide-react';
-import { checkAdminPin, hasAdminPin, setAdminPin, loginSession } from '../lib/store';
+import { checkAdminPin, hasAdminPin, setAdminPin, loginSession } from './store';
 
 export default function Login() {
   const [pin, setPin] = useState('');
