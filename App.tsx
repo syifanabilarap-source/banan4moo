@@ -1,10 +1,10 @@
 import { HashRouter, Routes, Route } from 'react-router-dom';
-import Home from './pages/Home';
-import Login from './pages/Login';
-import AdminMenu from './pages/AdminMenu';
-import AdminOrders from './pages/AdminOrders';
-import AdminReport from './pages/AdminReport';
-import ProtectedRoute from './components/ProtectedRoute';
+import Home from './Home';
+import Login from './Login';
+import AdminMenu from './AdminMenu';
+import AdminOrders from './AdminOrders';
+import AdminReport from './AdminReport';
+import ProtectedRoute from './ProtectedRoute';
 
 export default function App() {
   return (
